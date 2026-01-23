@@ -14,7 +14,7 @@ type DFlags struct {
 func main() {
 
     // flags
-    bypassDiag := flag.Bool("bypassPerformanceDiagnostic", false, "bypass performance diagnostic")
+    bypassDiag := flag.Bool("bypassPD", false, "bypass performance diagnostic")
     hideDetails := flag.Bool("hideDetails", false, "hide details")
     flag.Parse()
     diagnosticFlags := DFlags{

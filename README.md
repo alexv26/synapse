@@ -34,7 +34,7 @@ You can customize the diagnostic behavior using the following flags:
 
 | Flag | Description | Default |
 | --- | --- | --- |
-| `-bypassPerformanceDiagnostic` | Skips the speed test and latency/jitter analysis to save time. | `false` |
+| `-bypassPD` | Skips the speed test and latency/jitter analysis to save time. | `false` |
 | `-hideDetails` | Suppresses the raw technical data (IPs, MAC addresses, raw ping counts) and only shows the **Final Diagnosis**. | `false` |
 
 **Example: Quick Summary, Skip Performance Diagnostic**

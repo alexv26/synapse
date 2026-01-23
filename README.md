@@ -13,7 +13,7 @@ A robust, Go-based network diagnostic utility that analyzes your connection from
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/synapse.git
+git clone https://github.com/alexv26/synapse.git
 cd synapse
 go build -o synapse
 
@@ -37,7 +37,7 @@ You can customize the diagnostic behavior using the following flags:
 | `-bypassPerformanceDiagnostic` | Skips the speed test and latency/jitter analysis to save time. | `false` |
 | `-hideDetails` | Suppresses the raw technical data (IPs, MAC addresses, raw ping counts) and only shows the **Final Diagnosis**. | `false` |
 
-**Example: Quick Summary Only**
+**Example: Quick Summary, Skip Performance Diagnostic**
 
 ```bash
 ./synapse -bypassPerformanceDiagnostic -hideDetails

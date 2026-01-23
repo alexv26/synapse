@@ -61,12 +61,18 @@ The tool follows a **Fail-Fast** logic across seven distinct stages:
 ## Example Output
 
 ```text
-[ INTERNET REACHABILITY ]
-Status:         Major 🟧
-Summary:        Captive Portal Detected
-Evidence:       The network is redirecting traffic to a login page.
-Action:         Open your browser to sign in to the network.
+[ PRIMARY INTERFACE ]
+Network Interface:      Unknown ⚪️
+Status:                 Not Connected 🟥 (WiFi Off/Cable Unplugged)
+                        
 
+--- FINAL DIAGNOSIS ---
+
+INTERFACE
+   Status:    Critical 🟥
+   Summary:   No Connection
+   Evidence:  Hardware/Interface Off
+   Action:    Turn on Wi-Fi.
 ```
 
 ---

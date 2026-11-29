@@ -166,7 +166,6 @@ func run_diagnostic(flgs DFlags) (Diagnostic, error) {
 	// Goal: Is traffic being blocked?
 	d.runFirewallDiagnostic("portquiz.net")
 
-
 	return d, nil
 }
 
